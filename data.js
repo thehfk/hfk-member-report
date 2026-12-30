@@ -55,126 +55,126 @@ const HFK_DATA = {
           name: '강기택',
           company: '프리랜서',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         },
         {
           name: '권수은',
           company: '삼성서울병원',
           reg: '재등록',
-          attendance: [null, null, null, null, null, null],
+          attendance: [null, false, null, null, null, null],
           events: []
         },
         {
           name: '김민경',
           company: '에이비',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김수경',
           company: '한전',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김형록',
           company: '바나플레이스',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, true, null, null, null, null],
           events: []
         },
         {
           name: '민성희',
           company: 'CJ ENM',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         },
         {
           name: '박예진',
           company: 'CJ온스타일',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '박은정',
           company: '웨버샌드윅코리아',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '박재희',
           company: '이노크라스',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, false, null, null, null, null],
           events: []
         },
         {
           name: '서명기',
           company: '밴드앤링크',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '신윤아',
           company: '이지스자산운용',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, false, null, null, null, null],
           events: []
         },
         {
           name: '심희정',
           company: '어라우즈',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, true, null, null, null, null],
           events: []
         },
         {
           name: '유주환',
           company: 'CJ대한통운',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '이원영',
           company: '관세법인',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '이유림',
           company: 'GS SHOP',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '전나연',
           company: '주식회사 비아에듀',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '주선경',
           company: '무직',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, false, null, null, null, null],
           events: []
         },
         {
           name: '최승진',
           company: '주식회사 스튜디오에이엠티',
           reg: '첫등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, true, null, null, null, null],
           events: []
         }
       ]
@@ -322,56 +322,56 @@ const HFK_DATA = {
           name: '김소연',
           company: '계선',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김수경',
           company: '한전',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '나정환',
           company: '메디힐',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '민희준',
           company: '지마켓',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '박승표',
           company: '스케일업스쿼드',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         },
         {
           name: '우지연',
           company: '포스코인재창조원',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '임진영',
           company: '디테일즈',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         },
         {
           name: '홍재영',
           company: '주식회사 뉴비오스',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         }
       ]
@@ -389,77 +389,77 @@ const HFK_DATA = {
           name: '권나윤',
           company: '페일블루닷컴퍼니',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         },
         {
           name: '금가람',
           company: '우리밀',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김민주',
           company: '폴라초이스 코리아',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김선영',
           company: '(주)일룸',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김지영',
           company: '한국훼스토',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '송지향',
           company: '단비교육',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '심서현',
           company: '주식회사 키스인터내셔날',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '안성식',
           company: '(주)온고잉',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '조형진',
           company: 'SK네트웍스',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '홍수경',
           company: '대한항공',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         },
         {
           name: '황성준',
           company: 'ab180',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         }
       ]
@@ -691,77 +691,70 @@ const HFK_DATA = {
           name: '고운님',
           company: '슬로우베드(일룸)',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김민주',
           company: '폴라초이스 코리아',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김윤희',
           company: '삼성전자',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '김준영',
           company: '스타에셋파트너스',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '양은주',
           company: '신한라이프',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '오지영',
           company: '-',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, true, null, null, null, null],
           events: []
         },
         {
           name: '이진영',
           company: '(주)핀텔',
           reg: '첫등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, true, null, null, null, null],
           events: []
         },
         {
           name: '임성우',
           company: '삼성전자',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, false, null, null, null, null],
           events: []
         },
         {
           name: '차윤재',
           company: 'CJ ENM',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
-          events: []
-        },
-        {
-          name: '최우영',
-          company: '에스씨케이컴퍼니',
-          reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, false, null, null, null, null],
           events: []
         },
         {
           name: '허미현',
           company: '삼삼엠투',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         }
       ]
@@ -927,7 +920,7 @@ const HFK_DATA = {
           name: '문지현',
           company: '플레져 필라테스',
           reg: '재등록',
-          attendance: [false, false, null, null, null, null],
+          attendance: [false, true, null, null, null, null],
           events: []
         },
         {
@@ -966,28 +959,28 @@ const HFK_DATA = {
           name: '김이슬',
           company: '푸드믹스',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '노수현',
           company: '효성',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '박채운',
           company: '삼성전자',
           reg: '첫등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '윤다혜',
           company: 'Dahye Yoon',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, true, null, null, null, null],
           events: []
         },
         {
@@ -1001,14 +994,14 @@ const HFK_DATA = {
           name: '한송이',
           company: '동원',
           reg: '재등록',
-          attendance: [true, null, null, null, null, null],
+          attendance: [true, true, null, null, null, null],
           events: []
         },
         {
           name: '허정은',
           company: 'LG생활건강',
           reg: '재등록',
-          attendance: [false, null, null, null, null, null],
+          attendance: [false, false, null, null, null, null],
           events: []
         }
       ]
